@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prolink - Courant Faible & Réseaux</title>  <!-- SEO -->  <meta name="description" content="Prolink - Installation réseaux, caméras de surveillance, fibre optique et solutions courant faible en Algérie." />
+  <meta name="keywords" content="courant faible, réseaux, caméras, fibre optique, installation, algerie, prolink" />  <!-- Fonts & Icons -->  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;}
+
+    body{background:#0b1220;color:white;}
+
+    /* NAV */
+    nav{
+      position:fixed;top:0;left:0;width:100%;
+      background:rgba(15,23,42,0.8);
+      backdrop-filter:blur(10px);
+      display:flex;justify-content:space-between;
+      align-items:center;
+      padding:15px 40px;
+      z-index:1000;
+    }
+
+    nav h2{color:#38bdf8;}
+
+    nav a{
+      color:white;
+      margin-left:20px;
+      text-decoration:none;
+      font-size:14px;
+    }
+
+    nav a:hover{color:#38bdf8;}
+
+    /* HERO */
+    header{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,#0ea5e9,#1e3a8a);
+      padding:20px;
+    }
+
+    header h1{font-size:60px;}
+    header p{font-size:18px;margin-top:10px;opacity:0.9;}
+
+    .btn{
+      margin-top:25px;
+      padding:12px 25px;
+      background:white;
+      color:#1e3a8a;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{transform:scale(1.05);}
+
+    section{padding:80px 20px;max-width:1100px;margin:auto;}
+
+    h2{text-align:center;color:#38bdf8;margin-bottom:40px;}
+
+    /* SERVICES */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#111827;
+      padding:20px;
+      border-radius:15px;
+      transition:0.3s;
+      border:1px solid #1f2937;
+    }
+
+    .card:hover{transform:translateY(-8px);border-color:#38bdf8;}
+
+    .card i{font-size:30px;color:#38bdf8;margin-bottom:10px;}
+
+    /* ABOUT */
+    .about{color:#cbd5e1;text-align:center;line-height:1.8;}
+
+    /* CONTACT */
+    .contact-box{
+      text-align:center;
+    }
+
+    input,textarea{
+      width:100%;max-width:500px;
+      padding:12px;
+      margin:10px 0;
+      border:none;
+      border-radius:8px;
+    }
+
+    textarea{height:120px;}
+
+    .send{
+      background:#38bdf8;
+      color:black;
+      padding:12px 25px;
+      border:none;
+      border-radius:25px;
+      cursor:pointer;
+      font-weight:600;
+    }
+
+    /* WHATSAPP FLOAT */
+    .wa{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      color:white;
+      padding:15px;
+      border-radius:50%;
+      font-size:22px;
+      box-shadow:0 0 10px rgba(0,0,0,0.3);
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#020617;
+      color:#94a3b8;
+    }
+  </style></head><body><nav>
+  <h2>PROLINK</h2>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#about">À propos</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav><header>
+  <h1>PROLINK</h1>
+  <p>Courant Faible • Réseaux • Sécurité • Fibre Optique</p>
+  <a href="#services" class="btn">Découvrir</a>
+</header><section id="services">
+  <h2>Nos Services</h2>  <div class="grid">
+    <div class="card">
+      <i class="fas fa-network-wired"></i>
+      <h3>Réseaux</h3>
+      <p>Installation et configuration réseau professionnel.</p>
+    </div><div class="card">
+  <i class="fas fa-video"></i>
+  <h3>Caméras</h3>
+  <p>Surveillance CCTV avec accès mobile.</p>
+</div>
+
+<div class="card">
+  <i class="fas fa-lock"></i>
+  <h3>Contrôle d'accès</h3>
+  <p>Digicode, badges et systèmes intelligents.</p>
+</div>
+
+<div class="card">
+  <i class="fas fa-bolt"></i>
+  <h3>Dépannage</h3>
+  <p>Support rapide et intervention terrain.</p>
+</div>
+
+  </div>
+</section><section id="about">
+  <h2>À propos</h2>
+  <p class="about">
+    PROLINK est spécialisé dans les solutions de courant faible :
+    réseaux, fibre optique, sécurité et systèmes intelligents.
+    Notre priorité est la qualité et la satisfaction client.
+  </p>
+</section><section id="contact">
+  <h2>Contact</h2>  <div class="contact-box">
+    <form action="mailto:prolink.contact@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Votre nom" required>
+      <input type="email" name="email" placeholder="Votre email" required>
+      <textarea name="message" placeholder="Votre message"></textarea>
+      <button class="send" type="submit">Envoyer</button>
+    </form>
+  </div>
+</section><a class="wa" href="https://wa.me/213794812757" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a><footer>
+  © 2026 PROLINK - Tous droits réservés
+</footer></body>
+</html>
